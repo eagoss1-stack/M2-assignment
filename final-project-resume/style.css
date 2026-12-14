@@ -34,7 +34,7 @@ a {
     color: var(--primary);
 }
 
-/* Navigation */
+
 
 .site-header {
     background: var(--surface);
@@ -106,7 +106,7 @@ a {
     background: var(--primary-dark);
 }
 
-/* General Sections */
+
 
 section {
     padding: 65px 20px;
@@ -151,7 +151,7 @@ p {
     margin-bottom: 12px;
 }
 
-/* Hero */
+
 
 .hero,
 .background-hero {
@@ -174,7 +174,7 @@ p {
     font-size: 1.1rem;
 }
 
-/* About Me */
+
 
 .about-card,
 .get-to-know-card {
@@ -243,7 +243,7 @@ p {
     background: var(--primary-dark);
 }
 
-/* Information Boxes */
+
 
 .personal-details {
     display: grid;
@@ -271,7 +271,7 @@ p {
     font-size: 0.95rem;
 }
 
-/* General Cards */
+
 
 .card,
 .background-info-card,
@@ -326,7 +326,7 @@ p {
     line-height: 1.75;
 }
 
-/* Education Images */
+
 
 .education-images,
 .ualr-gallery {
@@ -344,7 +344,7 @@ p {
     border: 1px solid var(--border);
 }
 
-/* Skills */
+
 
 .skills-grid {
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -395,7 +395,7 @@ p {
     color: #e5f1ff;
 }
 
-/* Dark Mode */
+
 
 body.dark-mode {
     --background: #101d2e;
@@ -445,7 +445,7 @@ body.dark-mode .primary-link {
     color: white;
 }
 
-/* Responsive Layout */
+
 
 @media (max-width: 900px) {
     .nav-container {
